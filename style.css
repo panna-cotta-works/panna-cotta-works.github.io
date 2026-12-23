@@ -14,3 +14,5 @@ a{color:var(--accent)}
 img.hero{width:100%;border-radius:10px;display:block;margin:8px 0 24px}
 ul{padding-left:1.3em}
 footer{margin-top:64px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:16px}
+
+a.store{display:inline-block;padding:.6em 1.2em;border:1px solid currentColor;border-radius:6px;font-weight:bold;text-decoration:none}
